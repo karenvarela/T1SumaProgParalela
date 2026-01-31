@@ -1,0 +1,3 @@
+﻿  SumaArreglos.cpp
+C:\Users\g\Documents\MNA-V\CloudComputing\proyectosOMP\SumaArreglos\SumaArreglos.cpp(13,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  SumaArreglos.vcxproj -> C:\Users\g\Documents\MNA-V\CloudComputing\proyectosOMP\SumaArreglos\x64\Debug\SumaArreglos.exe
